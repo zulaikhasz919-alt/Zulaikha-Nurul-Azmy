@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Petualangan Belajar Q.S. al-‘Alaq/96: 1–5</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Nunito:wght@400;700;800&display=swap">
+<style>
+:root{--bg:#f6e7c1;--card:#fffaf0;--ink:#3a2a12;--gold:#c8901a;--gold2:#e9b949;--brown:#7a4a1d;--ok:#2e7d32;--bad:#b3392b;--line:#e2c88a;--sky:#ffeec7;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#241a0e;--card:#33250f;--ink:#f6e7c1;--line:#6b4f1f;--sky:#4a3513;--brown:#e9b949}}
+:root[data-theme="dark"]{--bg:#241a0e;--card:#33250f;--ink:#f6e7c1;--line:#6b4f1f;--sky:#4a3513;--brown:#e9b949}
+*{box-sizing:border-box}
+html{font-size:clamp(14px,min(2.4vw,3.6vh),22px);height:100%}
+body{margin:0;height:100%;display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--ink);font-family:Nunito,system-ui,sans-serif}
+.app{width:min(100%,177.78vh);aspect-ratio:16/9;max-height:100%;display:flex;flex-direction:column;overflow:hidden;background:radial-gradient(120% 40% at 50% 108%,var(--gold2) 0,transparent 70%),linear-gradient(180deg,var(--sky),var(--bg));position:relative}
+@media (max-aspect-ratio:1/1){.app{width:100%;height:100%;aspect-ratio:auto}}
+#bar{display:flex;gap:.4rem;align-items:center;padding:.4rem .7rem;background:var(--brown);color:#fff7e0;flex-wrap:wrap}
+#bar b{flex:1;text-align:center;font-size:.85rem;min-width:8rem}
+.nb{border:0;border-radius:.6rem;background:#ffffff26;color:inherit;font:inherit;font-weight:800;font-size:.8rem;padding:.4rem .7rem;min-height:2.2rem;cursor:pointer}
+.nb.s{width:2rem;min-height:2rem;padding:0;border-radius:50%;font-size:.75rem}
+.nb:hover{background:#ffffff44}.hid{visibility:hidden}
+#main{flex:1;min-height:0;overflow:auto;padding:.8rem 1.2rem}
+.pg{animation:in .35s ease;max-width:62rem;margin:0 auto}
+@keyframes in{from{opacity:0;transform:translateY(.6rem)}to{opacity:1;transform:none}}
+h1{font-size:2rem;margin:.2rem 0;color:var(--brown)}h2{font-size:1.5rem;margin:.2rem 0;color:var(--brown)}h3{margin:.2rem 0;font-size:1.1rem}p{margin:.3rem 0;line-height:1.45}
+.c{display:flex;align-items:center;justify-content:center;min-height:100%}
+.wel{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;align-items:center;max-width:none}
+@media (max-aspect-ratio:1/1){.wel{grid-template-columns:1fr;text-align:center}}
+.tag{font-weight:800;color:var(--gold);font-size:.9rem}.dev{font-size:.8rem;opacity:.85;margin-top:.8rem}
+.btn{border:0;border-radius:1rem;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#3a2305;font:inherit;font-weight:800;padding:.7rem 1.3rem;min-height:2.9rem;cursor:pointer;box-shadow:0 .2rem 0 #8a5e0e;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(1px)}
+.btn.alt{background:var(--card);border:2px solid var(--gold);box-shadow:none;color:var(--ink)}.btn.big{font-size:1.3rem;padding:.8rem 2.2rem}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.card{background:var(--card);border:2px solid var(--line);border-radius:1.1rem;padding:.9rem 1.1rem}
+.form{width:min(26rem,100%);display:grid;gap:.8rem}
+label{display:grid;gap:.25rem;font-weight:800}
+input,select{font:inherit;padding:.6rem .7rem;border-radius:.7rem;border:2px solid var(--line);background:var(--card);color:var(--ink);min-height:2.7rem}
+.err{color:var(--bad);font-weight:800;min-height:1.2rem;margin:0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:.8rem 0}
+@media (max-aspect-ratio:1/1){.grid3{grid-template-columns:1fr}}
+.mc{text-align:left;font:inherit;color:inherit;cursor:pointer;transition:.2s}
+.mc:hover{transform:translateY(-.3rem) scale(1.02);border-color:var(--gold);box-shadow:0 .6rem 1rem #7a4a1d33}
+.mc .ic{font-size:2.6rem}.mc small{display:block;margin-top:.4rem;font-weight:800;color:var(--gold)}
+.who{display:inline-block;background:var(--card);border:2px solid var(--line);border-radius:2rem;padding:.2rem .8rem;font-weight:800;font-size:.85rem}
+.bar{height:.7rem;border-radius:1rem;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--ok);transition:width .4s}
+.ar{font-family:Amiri,"Noto Naskh Arabic","Scheherazade New",serif;direction:rtl;font-size:1.7rem;line-height:1.9}
+.row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}.row.sp{justify-content:space-between}.row.ct{justify-content:center}
+.dots{display:flex;gap:.35rem;flex-wrap:wrap;margin:.5rem 0}
+.dot{width:1.9rem;height:1.9rem;border-radius:50%;border:2px solid var(--gold);background:var(--card);color:inherit;font:inherit;font-size:.75rem;font-weight:800;cursor:pointer;padding:0}
+.dot.on{background:var(--gold);color:#fff}.dot.cur{outline:3px solid var(--brown)}
+.badge{display:inline-block;background:var(--gold);color:#fff;border-radius:.6rem;padding:.1rem .6rem;font-size:.75rem;font-weight:800;margin-right:.3rem}
+.opt{display:block;width:100%;text-align:left;margin:.4rem 0;padding:.65rem .9rem;border-radius:.8rem;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer;min-height:2.8rem}
+.opt:hover{border-color:var(--gold)}.opt.sel{border-color:var(--ok);background:#2e7d3220;font-weight:800}.opt.ok{border-color:var(--ok);background:#2e7d3233}.opt.hl{outline:3px dashed var(--gold)}.opt.no{opacity:.45}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.fb{margin:.6rem 0;padding:.7rem 1rem;border-radius:.9rem;font-weight:700;background:var(--card);border-left:.4rem solid var(--gold)}.fb.g{border-color:var(--ok)}.fb.b{border-color:var(--bad)}
+.stat{display:flex;gap:.8rem;flex-wrap:wrap}.stat div{flex:1;min-width:6rem;text-align:center;background:var(--card);border:2px solid var(--line);border-radius:1rem;padding:.6rem}.stat b{display:block;font-size:1.6rem;color:var(--brown)}
+.slot{min-height:3.4rem;border:2px dashed var(--gold);border-radius:.9rem;padding:.4rem .8rem;display:flex;gap:.6rem;flex-wrap:wrap;direction:rtl;align-items:center;margin:.6rem 0}
+.ill{width:100%;max-height:60vh}.ill2{display:block;width:100%;max-width:26rem;max-height:27vh;margin:0 auto .4rem;filter:drop-shadow(0 .2rem .3rem #7a4a1d33)}
+#md{position:absolute;inset:0;background:#0008;display:none;align-items:center;justify-content:center;padding:1rem;z-index:9}
+#md .card{max-width:34rem;max-height:90%;overflow:auto;position:relative;padding-right:2.6rem}
+#md .x{position:absolute;right:.6rem;top:.6rem;width:2.2rem;height:2.2rem;border-radius:50%;border:0;background:var(--bad);color:#fff;font-weight:800;cursor:pointer}
+#md li{margin:.3rem 0;line-height:1.4}
+</style></head><body>
+<div class="app">
+<header id="bar">
+<button class="nb" id="bH" onclick="goHome()">🏠 Home</button>
+<button class="nb" id="bB" onclick="back()">⬅ Back</button>
+<button class="nb" id="bR" onclick="restart()">🔄 Restart</button>
+<b id="ttl">Q.S. al-‘Alaq/96: 1–5</b>
+<button class="nb s" id="bM" onclick="tgM()" title="Musik latar" aria-label="Musik latar">🎵</button>
+<button class="nb s" id="bS" onclick="tgS()" title="Efek suara" aria-label="Efek suara">🔔</button>
+<button class="nb s" onclick="modal('help')" title="Petunjuk" aria-label="Petunjuk">?</button>
+<button class="nb s" onclick="modal('info')" title="Informasi" aria-label="Informasi">i</button>
+</header>
+<main id="main"></main>
+<div id="md" onclick="if(event.target===this)modal()"><div class="card" id="mb"></div></div>
+</div>
+<script>
+const $=s=>document.querySelector(s),KEY='alalaq3_v1';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const rnd=a=>a[Math.random()*a.length|0];
+const PR=['Hebat! Jawabanmu tepat!','Luar biasa! Kamu berhasil!','Keren! Terus pertahankan semangat belajarmu!','Bagus sekali! Kamu semakin memahami materi!'];
+const ER=['Belum tepat, yuk coba pahami kembali petunjuknya.','Jangan menyerah! Mari kita pelajari lagi.','Hampir benar! Perhatikan kembali konsepnya.'];
+let S={name:'',cls:'',seen:{m:0,g:0,e:0},slide:0,max:0,gs:{},ea:{},ei:0,ep:0,er:null,pl:[]};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+if(S.mus===undefined)S.mus=1;if(S.sfx===undefined)S.sfx=1;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+/* ---------- audio (disintesis dengan Web Audio, tanpa file) ---------- */
+let AC=null,MG=null,mus=null,nt=0,bi=0,pi=2;const PE=[293.66,349.23,392,440,523.25,587.33];
+function ac(){try{if(!AC)AC=new(window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume()}catch(e){}return AC}
+function tone(f,t,d,v,ty,dest){const c=AC,o=c.createOscillator(),g=c.createGain();o.type=ty||'sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(v,t+.05);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(dest||c.destination);o.start(t);o.stop(t+d+.05)}
+function sched(){if(!AC||!MG)return;while(nt<AC.currentTime+1.5){const b=bi++%8;if(b===0){tone(146.83,nt,6,.045,'triangle',MG);tone(220,nt,6,.028,'triangle',MG)}if(b%2===0||Math.random()<.35){pi=Math.max(0,Math.min(5,pi+rnd([-1,0,1,1,-2])));tone(PE[pi],nt,1.5,.05,'sine',MG)}nt+=.8}}
+function musicOn(){if(!S.mus||mus||!ac())return;MG=AC.createGain();MG.gain.value=.6;MG.connect(AC.destination);nt=AC.currentTime+.1;mus=setInterval(sched,500);sched()}
+function musicOff(){clearInterval(mus);mus=null;if(MG&&AC)MG.gain.setTargetAtTime(0,AC.currentTime,.12)}
+function sfx(k){if(!S.sfx||!ac())return;const t=AC.currentTime,s=(f,o,d)=>tone(f,t+o,d,.09,'sine');if(k==='ok'){s(523.25,0,.25);s(659.25,.09,.3)}else if(k==='no'){s(262,0,.3);s(233,.12,.35)}else{[523.25,659.25,783.99,1046.5].forEach((f,i)=>s(f,i*.11,.45))}}
+function upAud(){$('#bM').textContent=S.mus?'🎵':'🔇';$('#bS').textContent=S.sfx?'🔔':'🔕';$('#bM').style.opacity=S.mus?1:.6;$('#bS').style.opacity=S.sfx?1:.6}
+function tgM(){S.mus=S.mus?0:1;save();S.mus?musicOn():musicOff();upAud()}
+function tgS(){S.sfx=S.sfx?0:1;save();upAud();sfx('ok')}
+document.addEventListener('pointerdown',()=>musicOn(),{once:true});
+document.addEventListener('visibilitychange',()=>{if(!AC)return;document.hidden?AC.suspend():(mus&&AC.resume())});
+let cur='welcome',hist=[],G={v:'hub'},M={},op={},warned=false;
+const AY=[
+{ar:'اِقْرَأْ بِاسْمِ رَبِّكَ الَّذِيْ خَلَقَ',tr:'Iqra’ bismi rabbikallażī khalaq.',art:'Bacalah dengan menyebut nama Tuhanmu yang menciptakan.',key:'Iqra’ = bacalah',ps:'Perintah membaca dengan menyebut nama Allah.',ct:'Berdoa sebelum belajar.'},
+{ar:'خَلَقَ الْإِنْسَانَ مِنْ عَلَقٍ',tr:'Khalaqal-insāna min ‘alaq.',art:'Dia menciptakan manusia dari segumpal darah.',key:'khalaq = menciptakan, ‘alaq = segumpal darah',ps:'Allah menciptakan manusia.',ct:'Bersyukur atas tubuh dan kehidupan.'},
+{ar:'اِقْرَأْ وَرَبُّكَ الْأَكْرَمُ',tr:'Iqra’ wa rabbukal-akram.',art:'Bacalah! Tuhanmulah Yang Mahamulia.',key:'akram = Mahamulia',ps:'Allah Mahamulia dan Maha Pemurah.',ct:'Rajin membaca Al-Qur’an.'},
+{ar:'الَّذِيْ عَلَّمَ بِالْقَلَمِ',tr:'Allażī ‘allama bil-qalam.',art:'Yang mengajar manusia dengan pena.',key:'qalam = pena',ps:'Allah mengajar manusia melalui pena.',ct:'Gemar menulis dan belajar.'},
+{ar:'عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ',tr:'‘Allamal-insāna mā lam ya‘lam.',art:'Dia mengajarkan manusia apa yang tidak diketahuinya.',key:'‘allama = mengajarkan',ps:'Allah mengajarkan hal yang belum kita ketahui.',ct:'Tidak malu bertanya dan terus belajar.'}];
+const HAB=['🤲 Berdoa sebelum belajar','📖 Membaca Al-Qur’an setiap hari','✏️ Menulis dengan rajin','🙋 Berani bertanya kepada guru','🤝 Membantu teman belajar','🙏 Bersyukur atas kemampuanku'];
+const Q=[
+{t:'mc',lv:'Mudah',q:'Surah yang sedang kita pelajari bernama …',o:['Al-Fatihah','Al-‘Alaq','An-Nas','Al-Ikhlas'],a:1,ex:'Kita belajar Q.S. al-‘Alaq ayat 1–5.'},
+{t:'tf',lv:'Mudah',q:'Kata “Iqra’” pada ayat pertama berarti “bacalah”.',o:['Benar','Salah'],a:0,ex:'Iqra’ adalah perintah membaca.'},
+{t:'mc',lv:'Mudah',q:'Ayat 1–5 Surah al-‘Alaq adalah wahyu pertama yang diterima oleh …',o:['Nabi Musa a.s.','Nabi Muhammad saw.','Nabi Isa a.s.','Nabi Ibrahim a.s.'],a:1,ex:'Wahyu pertama diterima Nabi Muhammad saw. melalui Malaikat Jibril.'},
+{t:'mc',lv:'Mudah',q:'Ayat ke-4 menyebut Allah mengajar manusia dengan …',o:['Pedang','Pena','Kertas saja','Gambar'],a:1,ex:'Bil-qalam artinya dengan pena.'},
+{t:'txt',lv:'Sedang',q:'Lengkapi: “Dia mengajarkan manusia apa yang ___ diketahuinya.” (satu kata)',a:['tidak','belum'],ex:'Mā lam ya‘lam = apa yang tidak/belum diketahuinya.'},
+{t:'mc',lv:'Sedang',q:'Dina membaca basmalah sebelum belajar. Perbuatan Dina sesuai dengan ayat ke …',o:['Ayat 1','Ayat 2','Ayat 4','Ayat 5'],a:0,ex:'Ayat 1: membaca dengan menyebut nama Allah.'},
+{t:'multi',lv:'Sedang',q:'Pilih SEMUA kebiasaan yang sesuai pesan Surah al-‘Alaq:',o:['Rajin membaca','Malas menulis','Berdoa sebelum belajar','Rajin menulis catatan'],a:[0,2,3],ex:'Membaca, menulis, dan berdoa sebelum belajar adalah pengamalan pesan surah.'},
+{t:'tf',lv:'Menantang',q:'Raka salah membaca ayat. Sikap yang baik adalah menertawakannya.',o:['Benar','Salah'],a:1,ex:'Kita menghargai teman dan mengoreksi dengan lembut.'},
+{t:'mc',lv:'Menantang',q:'Bimo belum lancar membaca Iqra’. Rani ingin menerapkan cinta sesama. Apa yang sebaiknya Rani lakukan?',o:['Membiarkannya sendiri','Membantu dan menyemangatinya dengan lembut','Mengejek agar cepat bisa','Pindah tempat duduk'],a:1,ex:'Cinta sesama: membantu teman tanpa mempermalukan.'},
+{t:'mc',lv:'Menantang',q:'Salma belum paham pelajaran, lalu bertanya kepada guru. Sikap Salma sesuai pesan ayat …',o:['Ayat 2','Ayat 3','Ayat 5','Tidak ada'],a:2,ex:'Ayat 5: Allah mengajarkan yang belum kita ketahui, jadi kita tidak malu bertanya.'}];
+const TL={mc:'Pilihan ganda',tf:'Benar-salah',multi:'Pilihan ganda kompleks',txt:'Isian singkat'};
+/* ---------- core ---------- */
+function go(p,rep){if(p!==cur){if(!rep)hist.push(cur);cur=p}if(p==='materi'){S.seen.m=1;save()}if(p==='games'){S.seen.g=1;G={v:'hub'};save()}render()}
+function goHome(){hist=[];cur=S.name?'home':'welcome';render()}
+function back(){cur=hist.pop()||(S.name?'home':'welcome');render()}
+function restart(){if(cur==='materi'){S.slide=0}else if(cur==='games'){G.v==='hub'||G.v==='end'?G={v:'hub'}:mission(G.n)}else if(cur==='eval'&&S.ep){S.ea={};S.ei=0;warned=false;save()}render()}
+function render(){const m=$('#main');m.innerHTML=P[cur]();m.scrollTop=0;
+$('#bH').classList.toggle('hid',cur==='welcome');$('#bB').classList.toggle('hid',cur==='welcome');
+$('#bR').classList.toggle('hid',!(cur==='materi'||(cur==='games'&&G.v!=='hub')||(cur==='eval'&&S.ep)));
+$('#ttl').textContent=({welcome:'Q.S. al-‘Alaq/96: 1–5',ident:'Identitas Murid',home:'Dashboard',materi:'Belajar Materi',games:'Bermain Games',eval:'Evaluasi',result:'Hasil Evaluasi'})[cur]}
+function modal(k){const d=$('#md');if(!k){d.style.display='none';return}
+$('#mb').innerHTML=(k==='help'?`<h2>❓ Petunjuk Penggunaan</h2><ul><li><b>Identitas:</b> tulis nama dan pilih kelas, lalu tekan MULAI BELAJAR.</li><li><b>Memilih menu:</b> di Dashboard, ketuk kartu Belajar Materi, Bermain Games, atau Evaluasi. Boleh urutan apa saja.</li><li><b>Tombol navigasi:</b> Home ke Dashboard, Back ke halaman sebelumnya, Restart mengulang aktivitas yang sedang dikerjakan.</li><li><b>Games:</b> pilih misi, lalu ketuk pilihan jawaban. Ketuk Petunjuk jika bingung. Skor bertambah otomatis.</li><li><b>Suara:</b> tombol 🎵 mematikan musik latar, tombol 🔔 mematikan efek suara.</li><li><b>Evaluasi:</b> jawab satu soal per tampilan, pindah dengan Sebelumnya/Berikutnya, lalu tekan Kumpulkan Jawaban.</li></ul>`:`<h2>ℹ️ Informasi Pengembang</h2><ul><li>Pengembang: Zulaikha Nurul Azmy, S.Pd.</li><li>Instansi: SD Negeri 1 Wadaslintang</li><li>Tahun pembuatan: 2026</li><li>Mata pelajaran: Pendidikan Agama Islam dan Budi Pekerti, Kelas III (Fase B)</li></ul><p style="font-size:.8rem">Progres disimpan di peramban perangkat ini saja, bukan di server.</p>`)+'<button class="x" onclick="modal()" aria-label="Tutup">✕</button>';d.style.display='flex'}
+const fb=(ok,t)=>{sfx(ok?'ok':'no');return fb0(ok,t)};const fb0=(ok,t)=>`<div class="fb ${ok?'g':'b'}">${ok?'✅ '+rnd(PR):'💡 '+rnd(ER)}${t?'<br><small>'+t+'</small>':''}</div>`;
+const prog=(a,b)=>`<div class="bar"><i style="width:${Math.round(a/b*100)}%"></i></div>`;
+/* ---------- ilustrasi (SVG inline) ---------- */
+const W=(l,b,c='ill2')=>`<svg class="${c}" viewBox="0 0 300 150" role="img" aria-label="${l}">${b}</svg>`;
+const DN='<path d="M0 118 Q80 88 150 112 T300 104 V150H0Z" fill="#e0a73a"/><path d="M0 136 Q100 110 200 134 T300 128 V150H0Z" fill="#b97a22"/>';
+const kid=(x,c,h,y=0)=>`<g transform="translate(${x} ${y})"><rect x="-13" y="88" width="26" height="36" rx="10" fill="${c}"/><circle cx="0" cy="76" r="${h?15:12}" fill="${h?c:'#3a2a12'}"/><circle cx="0" cy="79" r="11" fill="#f1c27d"/><circle cx="-4" cy="79" r="1.5" fill="#3a2a12"/><circle cx="4" cy="79" r="1.5" fill="#3a2a12"/><path d="M-4 84 Q0 87 4 84" stroke="#3a2a12" fill="none" stroke-width="1.3"/>${h?'':'<rect x="-11" y="64" width="22" height="7" rx="3" fill="#3a2a12"/>'}</g>`;
+const bk=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-22 0Q-11 -6 0 0Q11 -6 22 0V18Q11 12 0 18Q-11 12 -22 18Z" fill="#fffaf0" stroke="#7a4a1d" stroke-width="2"/><path d="M0 0V18" stroke="#7a4a1d" stroke-width="2"/></g>`;
+const crs='<path d="M40 24a18 18 0 1 0 14 28a14 14 0 1 1-14-28z" fill="#f6c453"/>';
+const palm=(x,s=1)=>`<g transform="translate(${x} 0) scale(${s})"><path d="M0 125Q-4 90 4 62" stroke="#7a4a1d" stroke-width="5" fill="none"/><path d="M4 62q-22-6-30 8M4 62q22-6 30 8M4 62q-14-18-26-8M4 62q14-18 26-8" stroke="#2e7d32" stroke-width="5" fill="none" stroke-linecap="round"/></g>`;
+const IL={
+w:W('Dua anak membaca buku di gurun',`<circle cx="150" cy="58" r="46" fill="#ffe08a" opacity=".6"/><circle cx="262" cy="26" r="15" fill="#f6c453"/>${DN}${palm(34,.9)}${palm(272,1.1)}<rect x="100" y="122" width="100" height="8" rx="4" fill="#b3392b"/>${kid(125,'#2e7d6b',1)}${kid(175,'#2a5fa8',0)}${bk(150,106,1.3)}<text x="150" y="42" text-anchor="middle" font-size="26" fill="#7a4a1d" font-family="Amiri,serif">اِقْرَأْ</text><text x="96" y="28" font-size="12">✨</text><text x="198" y="30" font-size="12">✨</text>`,'ill'),
+s0:W('Mushaf Al-Qur’an bercahaya',`<g stroke="#f6c453" stroke-width="3" opacity=".7" stroke-linecap="round"><path d="M150 70V10M150 70L100 22M150 70L200 22M150 70L66 52M150 70L234 52"/></g>${crs}<text x="245" y="40" font-size="16">⭐</text>${DN}<path d="M100 124L150 98L200 124Z" fill="#7a4a1d"/>${bk(150,76,2.4)}`),
+s1:W('Gua Hira diterangi cahaya wahyu',`<rect width="300" height="150" rx="12" fill="#2b2350"/><g fill="#fff"><circle cx="30" cy="20" r="1.5"/><circle cx="90" cy="35" r="1.5"/><circle cx="230" cy="18" r="1.5"/><circle cx="265" cy="50" r="1.5"/><circle cx="60" cy="60" r="1"/></g>${crs}<path d="M10 150L120 48L168 86L212 56L292 150Z" fill="#6b4423"/><path d="M128 0H152L172 122H108Z" fill="#fff2b0" opacity=".35"/><path d="M108 150Q108 96 140 96Q172 96 172 150Z" fill="#1c1208"/><ellipse cx="140" cy="128" rx="17" ry="20" fill="#ffd96b" opacity=".85"/><text x="140" y="34" text-anchor="middle" font-size="26" fill="#ffe9a0" font-family="Amiri,serif">اِقْرَأْ</text>`),
+s2:W('Dua anak membaca bersama',`${DN}<rect x="60" y="122" width="180" height="9" rx="4" fill="#b3392b"/>${kid(105,'#2e7d6b',1)}${kid(195,'#2a5fa8',0)}${bk(150,108,1.5)}<rect x="105" y="14" width="90" height="30" rx="14" fill="#fffaf0" stroke="#c8901a" stroke-width="2"/><text x="150" y="35" text-anchor="middle" font-size="16" font-weight="800" fill="#7a4a1d">Iqra’!</text>`),
+s3:W('Lima pesan ayat dalam alur bergambar',`<path d="M36 70H264" stroke="#c8901a" stroke-width="3" stroke-dasharray="6 5"/>${['🤲','🌍','📖','✏️','💡'].map((e,i)=>`<circle cx="${36+i*57}" cy="70" r="24" fill="#fffaf0" stroke="#c8901a" stroke-width="3"/><text x="${36+i*57}" y="78" text-anchor="middle" font-size="22">${e}</text><text x="${36+i*57}" y="118" text-anchor="middle" font-size="12" font-weight="800" fill="#7a4a1d">Ayat ${i+1}</text>`).join('')}`),
+s4:W('Anak bertanya di kelas',`${DN}<rect x="30" y="12" width="150" height="62" rx="6" fill="#2f5d50" stroke="#7a4a1d" stroke-width="4"/><text x="105" y="52" text-anchor="middle" font-size="24" fill="#fff" font-family="Amiri,serif">اِقْرَأْ</text>${kid(70,'#2a5fa8',0,6)}${bk(70,114,1)}${kid(235,'#c2185b',1,6)}<rect x="240" y="68" width="7" height="28" rx="3" fill="#f1c27d" transform="rotate(14 243 96)"/><rect x="205" y="118" width="60" height="7" fill="#7a4a1d"/><text x="195" y="60" font-size="18">🙋</text>`),
+s5:W('Hati dan buku sebagai tanda komitmen',`<path d="M150 128C58 72 98 22 150 60C202 22 242 72 150 128Z" fill="#e0556b"/>${bk(150,66,1.3)}<text x="66" y="40" font-size="18">✨</text><text x="228" y="44" font-size="18">✨</text><text x="246" y="112" font-size="16">⭐</text><text x="40" y="112" font-size="16">🤲</text>`),
+s6:W('Bintang dan buku tanda keberhasilan',`<path d="M150 10l18 38 41 5-30 28 8 41-37-21-37 21 8-41-30-28 41-5z" fill="#f6c453" stroke="#c8901a" stroke-width="3"/>${bk(150,124,1.6)}<text x="58" y="50" font-size="18">✨</text><text x="228" y="50" font-size="18">✨</text>`),
+map:W('Peta misi di gurun',`${DN}<path d="M20 122C80 62 120 132 160 88S250 44 285 74" stroke="#7a4a1d" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round" fill="none"/>${[[50,100],[160,88],[270,60]].map((p,i)=>`<path d="M${p[0]} ${p[1]}V${p[1]-34}" stroke="#7a4a1d" stroke-width="3"/><circle cx="${p[0]}" cy="${p[1]-40}" r="13" fill="#c8901a" stroke="#fff" stroke-width="2"/><text x="${p[0]}" y="${p[1]-35}" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">${i+1}</text>`).join('')}<text x="14" y="146" font-size="16">🏁</text><text x="270" y="26" font-size="18">🏆</text>`),
+ev:W('Lembar soal dengan tanda centang',`<rect x="100" y="14" width="96" height="122" rx="10" fill="#fffaf0" stroke="#7a4a1d" stroke-width="4"/><rect x="130" y="6" width="36" height="16" rx="5" fill="#c8901a"/>${[44,76,108].map(y=>`<text x="112" y="${y}" font-size="16" fill="#2e7d32">✔</text><path d="M136 ${y-5}H182" stroke="#c8901a" stroke-width="4" stroke-linecap="round"/>`).join('')}<text x="208" y="112" font-size="32">✏️</text>`)};
+/* ---------- pages ---------- */
+const P={};
+P.welcome=()=>`<section class="pg wel">${IL.w}<svg style="display:none" viewBox="0 0 400 260" role="img" aria-label="Buku terbuka di gurun pasir"><circle cx="300" cy="70" r="40" fill="#f6c453"/><path d="M0 200 Q100 130 200 190 T400 170 V260 H0Z" fill="#e0a73a"/><path d="M0 225 Q120 175 240 220 T400 210 V260 H0Z" fill="#b97a22"/><path d="M110 120 Q155 100 200 120 Q245 100 290 120 V200 Q245 182 200 200 Q155 182 110 200Z" fill="#fffaf0" stroke="#7a4a1d" stroke-width="4"/><path d="M200 120V200" stroke="#7a4a1d" stroke-width="3"/><text x="155" y="172" font-size="34" text-anchor="middle" fill="#7a4a1d" font-family="Amiri,serif">اقرأ</text><text x="248" y="168" font-size="22" text-anchor="middle" fill="#7a4a1d">✏️</text></svg>
+<div><p class="tag">Pendidikan Agama Islam dan Budi Pekerti • Kelas III (Fase B)</p><h1>Q.S. al-‘Alaq/96: 1–5</h1><p>Membaca, memahami, dan mengamalkan pesan wahyu pertama.</p><p><button class="btn big" onclick="go('ident')">▶ MULAI</button></p><p class="dev">Pengembang: Zulaikha Nurul Azmy, S.Pd. • SD Negeri 1 Wadaslintang</p></div></section>`;
+P.ident=()=>`<section class="pg c"><div class="card form"><h2>Siapa namamu? 😊</h2><label>Nama Murid<input id="nm" maxlength="30" autocomplete="off" value="${esc(S.name)}"></label><label>Kelas<select id="kl"><option value="">Pilih kelas</option>${['I','II','III','IV','V','VI'].map(k=>`<option ${S.cls==='Kelas '+k?'selected':''}>Kelas ${k}</option>`).join('')}</select></label><p class="err" id="er"></p><button class="btn" onclick="start()">MULAI BELAJAR</button></div></section>`;
+function start(){const n=$('#nm').value.trim(),k=$('#kl').value;if(!n||!k){$('#er').textContent=!n?'Nama wajib diisi ya.':'Kelas wajib dipilih ya.';return}S.name=n;S.cls=k;save();hist=[];cur='home';render()}
+P.home=()=>{const gp=Object.keys(S.gs).length,e=S.er;return `<section class="pg"><span class="who">👤 ${esc(S.name)} • ${esc(S.cls)}</span><h2>Halo, ${esc(S.name)}!</h2><p>Selamat datang di petualangan belajar Q.S. al-‘Alaq/96: 1–5.</p>
+<div class="grid3"><button class="card mc" onclick="go('materi')"><div class="ic">📖</div><h3>Belajar Materi</h3><p>Pelajari materi melalui penjelasan singkat, ilustrasi, dan contoh kontekstual.</p><small>${S.seen.m?'✔ Dibuka • '+(S.max+1)+'/7 bagian':'Belum dibuka'}</small></button>
+<button class="card mc" onclick="go('games')"><div class="ic">🎮</div><h3>Bermain Games</h3><p>Selesaikan berbagai misi dan tantangan untuk menguji pemahaman.</p><small>${gp?'✔ '+gp+'/3 misi dimainkan':'Belum dimainkan'}</small></button>
+<button class="card mc" onclick="go('eval')"><div class="ic">📋</div><h3>Evaluasi</h3><p>Kerjakan soal untuk mengetahui pemahaman setelah belajar.</p><small>${e?'✔ Nilai terakhir: '+e.nilai:(S.ep?'Sedang dikerjakan':'Belum dikerjakan')}</small></button></div>
+<p><b>Progres belajarmu</b></p>${prog(S.seen.m+(gp>0)+(!!e),3)}<p><button class="btn alt" onclick="start2()">✏️ Ubah identitas</button></p></section>`};
+function start2(){go('ident')}
+/* ---- materi ---- */
+const SL=[
+()=>`<h2>1. Mengenal Surah al-‘Alaq</h2>${IL.s0}<div class="card"><p class="ar" style="text-align:center;font-size:2.4rem">سُوْرَةُ الْعَلَقِ</p><p>📚 Surah al-‘Alaq adalah surah ke-96 dalam Al-Qur’an.</p><p>🎯 Kita belajar <b>ayat 1–5</b>, ayat-ayat pertama yang Allah turunkan.</p></div><div class="fb">🤔 Pantik: Siapa yang pernah mendengar Surah al-‘Alaq?</div>`,
+()=>`<h2>2. Wahyu Pertama</h2>${IL.s1}<div class="card"><p style="font-size:2rem;text-align:center">🏔️ 🌙 📖</p><p>Nabi Muhammad saw. sedang menyendiri di Gua Hira. Malaikat Jibril datang membawa wahyu pertama.</p><p>Kata pertamanya adalah <b>“Iqra’!”</b> artinya <b>“Bacalah!”</b></p></div><div class="fb">🤔 Pantik: Mengapa perintah pertama Allah adalah membaca?</div>`,
+()=>`<h2>3. Baca dan Pahami Ayat 1–5</h2>${IL.s2}<p>Ketuk setiap ayat untuk melihat cara baca dan artinya.</p>${AY.map((a,i)=>`<button class="opt" onclick="tg(${i})"><span class="badge">Ayat ${i+1}</span><span class="ar">${a.ar}</span>${op[i]?`<br><i>${a.tr}</i><br><b>${a.art}</b>`:''}</button>`).join('')}`,
+()=>`<h2>4. Pesan Setiap Ayat</h2>${IL.s3}${AY.map((a,i)=>`<div class="card" style="margin:.4rem 0;padding:.5rem .9rem"><span class="badge">Ayat ${i+1}</span> <b>${a.ps}</b><br><small>Contoh: ${a.ct}</small></div>`).join('')}`,
+()=>`<h2>5. Dalam Kehidupan Sehari-hari</h2>${IL.s4}<div class="g2">${['🤲 Berdoa sebelum belajar di sekolah dan di rumah.','📖 Membaca buku pelajaran dan Al-Qur’an dengan sungguh-sungguh.','✏️ Menulis catatan dengan rapi memakai pena atau pensil.','🙋 Bertanya kepada guru ketika belum paham.'].map(t=>`<div class="card">${t}</div>`).join('')}</div><div class="fb">🤝 Ilmu digunakan untuk kebaikan, misalnya membantu teman yang belum lancar membaca.</div>`,
+()=>`<h2>6. Ayo Berkomitmen!</h2>${IL.s5}<p>Ketuk maksimal 3 kebiasaan yang ingin kamu lakukan:</p><div class="g2">${HAB.map((h,i)=>`<button class="opt ${S.pl.includes(i)?'sel':''}" onclick="pl(${i})">${h}</button>`).join('')}</div>${S.pl.length?`<div class="card" style="margin-top:.6rem"><b>📝 Kartu Komitmenku</b><p>Aku, ${esc(S.name)}, berkomitmen untuk:<br>${S.pl.map(i=>HAB[i]).join('<br>')}</p></div>`:''}`,
+()=>`<h2>7. Rangkuman</h2>${IL.s6}<div class="card"><p>✅ Surah al-‘Alaq ayat 1–5 adalah wahyu pertama.</p><p>✅ Allah memerintahkan kita membaca dengan menyebut nama-Nya.</p><p>✅ Allah mengajar manusia dengan pena dan mengajarkan hal yang belum diketahui.</p><p>✅ Kita rajin belajar, bersyukur, dan menyayangi sesama.</p></div><div class="row ct" style="margin-top:.6rem"><button class="btn" onclick="go('games')">🎮 Bermain Games</button><button class="btn" onclick="go('eval')">📋 Evaluasi</button></div>`];
+const tg=i=>{op[i]=!op[i];render()},pl=i=>{const k=S.pl.indexOf(i);k>=0?S.pl.splice(k,1):S.pl.length<3&&S.pl.push(i);save();render()};
+P.materi=()=>{S.max=Math.max(S.max,S.slide);save();const s=S.slide;return `<section class="pg">${SL[s]()}<div class="row sp" style="margin-top:.8rem"><button class="btn alt" onclick="sl(-1)" ${s?'':'disabled'}>◀ Sebelumnya</button><button class="btn alt" onclick="goHome()">🏠 Dashboard</button><button class="btn" onclick="sl(1)" ${s<6?'':'disabled'}>Berikutnya ▶</button></div><div style="margin-top:.5rem">${prog(s+1,7)}</div></section>`};
+const sl=d=>{S.slide=Math.max(0,Math.min(6,S.slide+d));save();render()};
+/* ---- games ---- */
+const MS=[{n:1,t:'Jodohkan Ayat',lv:'Mudah',d:'Pasangkan ayat dengan artinya.'},{n:2,t:'Susun Ayat',lv:'Sedang',d:'Susun kata menjadi ayat yang benar.'},{n:3,t:'Pilih yang Tepat',lv:'Menantang',d:'Tentukan kebiasaan yang sesuai pesan surah.'}];
+const PZ=[{a:2,w:['اِقْرَأْ','وَرَبُّكَ','الْأَكْرَمُ']},{a:3,w:['الَّذِيْ','عَلَّمَ','بِالْقَلَمِ']},{a:4,w:['عَلَّمَ','الْإِنْسَانَ','مَا','لَمْ','يَعْلَمْ']}];
+const CL=[['Berdoa dulu sebelum belajar',1,'Ayat 1: membaca dengan menyebut nama Allah.','Ingat ayat 1.'],['Malu bertanya walau belum paham',0,'Ayat 5: Allah mengajarkan yang belum kita tahu, jadi kita berani bertanya.','Ingat ayat 5.'],['Rajin menulis catatan pelajaran',1,'Ayat 4: Allah mengajar dengan pena.','Ingat kata “qalam”.'],['Menertawakan teman yang salah membaca',0,'Kita menghargai teman dan membantu dengan lembut.','Bagaimana perasaan temanmu?'],['Membantu teman yang belum lancar membaca',1,'Ilmu digunakan untuk kebaikan dan menyayangi sesama.','Ini bentuk cinta sesama.'],['Membaca Al-Qur’an setiap hari',1,'Ayat 1 dan 3: perintah membaca.','Ingat “Iqra’”.']];
+const MAX={1:50,2:30,3:60};
+function mission(n){G={v:n,n};M=n===1?{sel:null,done:[],ord:shuf([0,1,2,3,4]),sc:0,msg:''}:n===2?{i:0,pl:[],used:[],pool:null,mist:0,sc:0,msg:'',hl:null,ok:false}:{i:0,sc:0,ans:null,msg:'',tip:''};if(n===2)M.pool=shuf(PZ[0].w.map((w,k)=>k));render()}
+function fin(){sfx('win');const n=G.n;S.gs[n]=Math.max(S.gs[n]||0,M.sc);save();G={v:'end',n,sc:M.sc};render()}
+function m1s(i){if(!M.done.includes(i)){M.sel=i;M.msg='';render()}}
+function m1a(j){if(M.sel===null){M.msg='<div class="fb">👆 Pilih ayatnya dulu ya.</div>';render();return}
+if(M.done.includes(j))return;if(j===M.sel){M.done.push(j);M.sc+=10;M.msg=fb(1,AY[j].tr);M.sel=null;if(M.done.length===5)return fin()}else M.msg=fb(0,'Perhatikan kata kunci ayat yang kamu pilih: '+AY[M.sel].key+'.');render()}
+function m1h(){M.msg=M.sel===null?'<div class="fb">💡 Pilih satu ayat dulu, lalu ketuk Petunjuk.</div>':`<div class="fb">💡 Kata kunci: ${AY[M.sel].key}.</div>`;render()}
+function m2c(k){const p=PZ[M.i],w=M.pool[k]!==undefined?p.w[M.pool[k]]:'',ex=p.w[M.pl.length];M.hl=null;
+if(w===ex){M.pl.push(w);M.used.push(k);if(M.pl.length===p.w.length){M.sc+=M.mist?5:10;M.ok=true;M.msg=fb(1,AY[p.a].tr+' — '+AY[p.a].art)}else M.msg=''}else{M.mist++;M.msg=fb(0,'Bacalah ayat dari kanan ke kiri. Kata berikutnya belum itu.')}render()}
+function m2h(){M.hl=PZ[M.i].w[M.pl.length];M.msg='<div class="fb">💡 Kata yang menyala adalah kata berikutnya.</div>';render()}
+function m2n(){if(M.i>=2)return fin();M.i++;M.pl=[];M.used=[];M.mist=0;M.ok=false;M.msg='';M.pool=shuf(PZ[M.i].w.map((w,k)=>k));render()}
+function m3a(v){if(M.ans!==null)return;const c=CL[M.i];M.ans=v;const ok=v===c[1];if(ok)M.sc+=10;M.msg=fb(ok,c[2]);render()}
+function m3n(){if(M.i>=5)return fin();M.i++;M.ans=null;M.msg='';M.tip='';render()}
+const tools=h=>`<div class="row" style="margin-top:.5rem"><button class="btn alt" onclick="${h}">💡 Petunjuk</button><button class="btn alt" onclick="mission(${G.n})">🔁 Ulangi</button><button class="btn alt" onclick="G={v:'hub'};render()">🗺️ Pilih Misi</button></div>`;
+const hdr=t=>`<div class="row sp"><h2>Misi ${G.n}: ${t}</h2><span class="badge" style="font-size:1rem">⭐ Skor: ${M.sc}</span></div>`;
+P.games=()=>{const v=G.v;
+if(v==='hub'){const tot=Object.values(S.gs).reduce((a,b)=>a+b,0),mx=140;return `<section class="pg"><h2>🗺️ Petualangan Misi</h2><p>Pilih misi mana saja. Kumpulkan skor setinggi-tingginya! Ketuk tanda <b>?</b> di atas untuk cara bermain.</p>${IL.map}<div class="grid3">${MS.map(m=>`<div class="card"><span class="badge">${m.lv}</span><h3>Misi ${m.n}: ${m.t}</h3><p>${m.d}</p><p>Skor terbaik: <b>${S.gs[m.n]||0}/${MAX[m.n]}</b> ${(S.gs[m.n]||0)>=MAX[m.n]*.8?'⭐':''}</p><button class="btn" onclick="mission(${m.n})">▶ Mulai</button></div>`).join('')}</div><div class="card"><b>Total skor: ${tot}/${mx}</b> ${prog(tot,mx)}${tot>=mx*.8?'<p>🏆 Luar biasa! Kamu pahlawan Al-‘Alaq!</p>':''}</div><p><button class="btn alt" onclick="goHome()">🏠 Kembali ke Dashboard</button></p></section>`}
+if(v==='end'){const r=G.sc/MAX[G.n],st=r>=.8?3:r>=.5?2:1;return `<section class="pg c"><div class="card" style="text-align:center">${IL.s6}<h2>Misi ${G.n} Selesai!</h2><p style="font-size:2.4rem">${'⭐'.repeat(st)}${'☆'.repeat(3-st)}</p><p><b>Skor: ${G.sc}/${MAX[G.n]}</b></p><p>${st===3?'Hebat! Kamu sangat memahami materi!':st===2?'Bagus sekali! Sedikit lagi sempurna!':'Terima kasih sudah berusaha. Yuk coba lagi, kamu pasti bisa!'}</p><div class="row ct"><button class="btn" onclick="mission(${G.n})">🔁 Ulangi Permainan</button><button class="btn alt" onclick="G={v:'hub'};render()">🗺️ Misi Lain</button><button class="btn alt" onclick="goHome()">🏠 Dashboard</button></div></div></section>`}
+if(v===1)return `<section class="pg">${hdr('Jodohkan Ayat')}<p>Ketuk satu ayat, lalu ketuk artinya. Terjodohkan: ${M.done.length}/5</p>${M.msg}<div class="g2"><div>${AY.map((a,i)=>`<button class="opt ${M.done.includes(i)?'ok':M.sel===i?'sel':''}" onclick="m1s(${i})"><span class="ar" style="font-size:1.25rem;line-height:1.6">${a.ar}</span><br><small>${a.tr}</small></button>`).join('')}</div><div>${M.ord.map(j=>`<button class="opt ${M.done.includes(j)?'ok':''}" style="min-height:4.2rem" onclick="m1a(${j})">${AY[j].art}</button>`).join('')}</div></div>${tools('m1h()')}</section>`;
+if(v===2){const p=PZ[M.i];return `<section class="pg">${hdr('Susun Ayat')}<p>Puzzle ${M.i+1}/3 — Ketuk kata dengan urutan yang benar. Arti: <i>${AY[p.a].art}</i></p><div class="slot ar">${M.pl.map(w=>`<span>${w}</span>`).join('')||'<small style="direction:ltr">Ayat akan tersusun di sini</small>'}</div>${M.msg}<div class="row ct" style="direction:rtl">${M.pool.map((wi,k)=>M.used.includes(k)?'':`<button class="opt ar ${M.hl===p.w[wi]?'hl':''}" style="width:auto;text-align:center" onclick="m2c(${k})">${p.w[wi]}</button>`).join('')}</div>${M.ok?`<p class="row ct"><button class="btn" onclick="m2n()">${M.i>=2?'🏁 Selesai':'Lanjut ▶'}</button></p>`:''}${tools('m2h()')}</section>`}
+const c=CL[M.i];return `<section class="pg">${hdr('Pilih yang Tepat')}<p>Soal ${M.i+1}/${CL.length}. Apakah kebiasaan ini sesuai pesan Surah al-‘Alaq?</p><div class="card"><p style="font-size:3rem;text-align:center;margin:0">${['🤲','🙈','✏️','😆','🤝','📖'][M.i]}</p><h3 style="text-align:center">${c[0]}</h3></div>${M.tip?`<div class="fb">💡 ${M.tip}</div>`:''}${M.msg}<div class="g2"><button class="opt ${M.ans===1?(c[1]?'ok':'no'):''}" onclick="m3a(1)">✅ Sesuai</button><button class="opt ${M.ans===0?(c[1]?'no':'ok'):''}" onclick="m3a(0)">❌ Belum sesuai</button></div>${M.ans!==null?`<p class="row ct"><button class="btn" onclick="m3n()">${M.i>=5?'🏁 Selesai':'Lanjut ▶'}</button></p>`:''}${tools(`M.tip=CL[M.i][3];render()`)}</section>`};
+/* ---- evaluasi ---- */
+const answered=i=>{const a=S.ea[i];return a!==undefined&&a!==''&&!(Array.isArray(a)&&!a.length)};
+P.eval=()=>{if(!S.ep)return `<section class="pg c"><div class="card" style="text-align:center;max-width:32rem">${IL.ev}<h2>📋 Evaluasi</h2><p>${Q.length} soal: pilihan ganda, benar-salah, pilihan ganda kompleks, dan isian singkat. Tingkat: mudah, sedang, menantang.</p><p>Jawaban dan kunci akan tampil setelah kamu mengumpulkan jawaban.</p><div class="row ct"><button class="btn big" onclick="S.ep=1;S.ea={};S.ei=0;warned=false;save();render()">${S.er?'🔁 Ulangi Evaluasi':'▶ Mulai Evaluasi'}</button><button class="btn alt" onclick="goHome()">🏠 Dashboard</button></div></div></section>`;
+const i=S.ei,q=Q[i],a=S.ea[i];let o='';
+if(q.t==='txt')o=`<input style="width:100%" placeholder="Ketik jawabanmu" value="${esc(a||'')}" oninput="S.ea[S.ei]=this.value;save()">`;
+else o=q.o.map((x,k)=>`<button class="opt ${q.t==='multi'?((a||[]).includes(k)?'sel':''):a===k?'sel':''}" onclick="sa(${k})">${q.t==='multi'?((a||[]).includes(k)?'☑ ':'☐ '):''}${x}</button>`).join('');
+return `<section class="pg"><div class="dots">${Q.map((_,k)=>`<button class="dot ${answered(k)?'on':''} ${k===i?'cur':''}" onclick="S.ei=${k};save();render()" aria-label="Soal ${k+1}">${k+1}</button>`).join('')}</div><div class="card"><span class="badge">Soal ${i+1} dari ${Q.length}</span><span class="badge" style="background:var(--brown)">${q.lv}</span><small>${TL[q.t]}${q.t==='multi'?' (boleh lebih dari satu)':''}</small><h3 style="margin:.6rem 0">${q.q}</h3>${o}</div><p class="err" id="wm"></p><div class="row sp"><button class="btn alt" onclick="S.ei=${i}-1;save();render()" ${i?'':'disabled'}>◀ Sebelumnya</button><button class="btn" onclick="submitE()">✅ Kumpulkan Jawaban</button><button class="btn alt" onclick="S.ei=${i}+1;save();render()" ${i<Q.length-1?'':'disabled'}>Berikutnya ▶</button></div></section>`};
+function sa(k){const q=Q[S.ei];if(q.t==='multi'){const a=S.ea[S.ei]||[],x=a.indexOf(k);x>=0?a.splice(x,1):a.push(k);S.ea[S.ei]=a}else S.ea[S.ei]=k;save();render()}
+const norm=s=>String(s||'').trim().toLowerCase();
+const isOk=(q,a)=>q.t==='multi'?Array.isArray(a)&&a.length===q.a.length&&q.a.every(x=>a.includes(x)):q.t==='txt'?q.a.includes(norm(a)):a===q.a;
+const atxt=(q,a)=>a===undefined||a===''||(Array.isArray(a)&&!a.length)?'(belum dijawab)':q.t==='multi'?a.map(k=>q.o[k]).join(', '):q.t==='txt'?a:q.o[a];
+const ctxt=q=>q.t==='multi'?q.a.map(k=>q.o[k]).join(', '):q.t==='txt'?q.a[0]:q.o[q.a];
+function submitE(){const un=Q.filter((_,k)=>!answered(k)).length;if(un&&!warned){warned=true;$('#wm').textContent=`Masih ada ${un} soal belum dijawab. Tekan Kumpulkan lagi jika ingin tetap mengumpulkan.`;return}
+const det=Q.map((q,k)=>({ok:isOk(q,S.ea[k]),u:atxt(q,S.ea[k])})),b=det.filter(d=>d.ok).length,nilai=Math.round(b/Q.length*100);
+if(nilai>=76)sfx('win');S.er={b,s:Q.length-b,nilai,pct:nilai,det};S.ep=0;S.ea={};S.ei=0;S.seen.e=1;warned=false;save();go('result',true)}
+P.result=()=>{const r=S.er;if(!r)return '<section class="pg c"><p>Belum ada hasil.</p></section>';const n=r.nilai,k=n>=86?['Sangat Baik','🏆 Luar biasa! Kamu sangat memahami Surah al-‘Alaq. Teruslah rajin membaca!']:n>=76?['Baik','👍 Bagus sekali! Sedikit lagi kamu akan sangat menguasai materi.']:n>=66?['Cukup','🙂 Kamu sudah berusaha. Yuk pelajari lagi bagian yang belum tepat.']:['Perlu Bimbingan','💛 Jangan menyerah! Mari belajar materi lagi bersama guru atau temanmu.'];
+return `<section class="pg">${n>=76?IL.s6:IL.s5}<h2>Hasil Evaluasi</h2><span class="who">👤 ${esc(S.name)} • ${esc(S.cls)}</span><div class="stat" style="margin:.6rem 0"><div><b>${r.b}</b>Benar</div><div><b>${r.s}</b>Salah</div><div><b>${n}</b>Nilai (0–100)</div><div><b>${r.pct}%</b>Keberhasilan</div></div><div class="fb ${n>=76?'g':''}"><b>${k[0]}</b><br>${k[1]}</div><h3>Pembahasan</h3>${Q.map((q,i)=>`<div class="card" style="margin:.4rem 0;padding:.6rem .9rem"><b>${r.det[i].ok?'✅':'❌'} ${i+1}. ${q.q}</b><br><small>Jawabanmu: ${esc(r.det[i].u)}${r.det[i].ok?'':'<br>Jawaban benar: '+ctxt(q)}<br>💡 ${q.ex}</small></div>`).join('')}<div class="row ct" style="margin-top:.6rem"><button class="btn" onclick="S.ep=1;S.ea={};S.ei=0;save();go('eval',true)">🔁 Ulangi Evaluasi</button><button class="btn alt" onclick="go('materi')">📖 Belajar Materi</button><button class="btn alt" onclick="goHome()">🏠 Kembali ke Dashboard</button></div></section>`};
+if(S.name&&S.cls){cur='home'}
+if(S.ep)cur='eval';
+upAud();render();
+</script></body></html>
